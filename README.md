@@ -1,121 +1,145 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,40:31215E,100:8057D5&height=220&section=header&text=WAIZ&fontSize=80&fontColor=FFFFFF&fontAlignY=38&desc=FOUNDER%20%7C%20DEVELOPER%20%7C%20TECHNOLOGY%20ENTHUSIAST&descSize=15&descAlignY=59&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,35:291B50,70:50318B,100:8962DB&height=240&section=header&text=WAIZ&fontSize=86&fontColor=FFFFFF&fontAlignY=38&desc=FOUNDER%20%7C%20DEVELOPER%20%7C%20TECHNOLOGY%20ENTHUSIAST&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
-# Hey, I'm Waiz 👋
+<a href="https://github.com/rootwaiz">
+<img src="https://img.shields.io/badge/GitHub-rootwaiz-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://lunovia.com.tr">
+<img src="https://img.shields.io/badge/Website-Lunovia-7654D6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=rootwaiz&style=for-the-badge&color=7654D6&label=PROFILE+VIEWS" />
 
-### Building digital products. Engineering systems. Exploring possibilities.
-
-[![GitHub](https://img.shields.io/badge/GitHub-rootwaiz-181717?style=for-the-badge&logo=github)](https://github.com/rootwaiz)
-[![Website](https://img.shields.io/badge/Website-Lunovia-7050C8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lunovia.com.tr)
-[![Profile Views](https://komarev.com/ghpvc/?username=rootwaiz&style=for-the-badge&color=7050C8)](https://github.com/rootwaiz)
+### Building ideas into products. Engineering systems. Exploring possibilities.
 
 </div>
 
 ---
 
-## `$ whoami`
+# `01` — About Me
 
-I'm **Waiz**, a founder, software developer, and technology enthusiast interested in building digital products, designing systems, and exploring the engineering behind modern software.
+Hey, I'm **Waiz**.
 
-My work and interests span multiple areas of technology, including web application development, backend architecture, API engineering, infrastructure, cybersecurity, and software product development.
+I'm a founder and developer interested in software engineering, digital products, infrastructure, application security, and the technologies that power modern digital ecosystems.
 
-I enjoy working across different layers of a product — from designing its architecture and implementing backend services to building user interfaces, integrating external platforms, and managing deployment infrastructure.
+I enjoy working across different layers of technology — from backend systems and API architecture to frontend development, infrastructure configuration, security considerations, and product engineering.
 
-I'm particularly interested in understanding how complex systems work together and how independent components can become reliable, scalable products.
+My approach to development is driven by curiosity, experimentation, and a desire to understand how things work beneath the surface.
 
-Outside conventional software development, I also have a creative background in music and digital media.
+I don't limit myself to a single technology or engineering discipline. I enjoy exploring different tools, connecting independent systems, and turning ideas into functional products.
 
-**I build, experiment, learn, and share.**
+### A few things about me
+
+- Building and exploring technology-driven products.
+- Working with web technologies, backend systems, and APIs.
+- Interested in systems programming and application architecture.
+- Exploring cybersecurity, infrastructure, and platform engineering.
+- Experimenting with automation, AI, and emerging technologies.
+- Passionate about open-source software and independent development.
+- Creative background in music and digital media.
+
+> I believe the best way to understand technology is to build with it.
 
 ---
 
-## 🧩 What I Do
+# `02` — What I Work On
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💻 Software Engineering
 
-- Full-stack web development
-- Backend application development
+- Full-stack application development
+- Backend engineering
 - Frontend architecture
-- RESTful API design
+- REST API development
 - Application architecture
 - Authentication systems
-- Database-driven applications
-- Developer tools
+- Software modernization
+- Modular system design
+- Performance optimization
+- Developer tooling
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏗️ Infrastructure & Systems
+### 🏗️ Systems & Infrastructure
 
 - Linux environments
-- Server administration
-- Web hosting infrastructure
+- Web server management
+- Hosting infrastructure
+- Domain and DNS configuration
+- Cloudflare infrastructure
 - Deployment workflows
-- Domain and DNS management
-- Cloudflare configuration
+- Server-side configuration
 - Application hosting
-- Technical troubleshooting
+- Infrastructure troubleshooting
+- Environment management
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔐 Security Engineering
+### 🔐 Application Security
 
 - Web application security
 - API security
-- Authentication and authorization
-- JWT-based authentication
-- Application security auditing
-- Session and token management
-- Secure development practices
+- JWT authentication
+- Access and refresh token systems
+- Authorization models
+- Secure session management
+- Input validation
+- Security auditing
+- Secure software architecture
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Product & Platform Development
+### 🚀 Product & Platform Engineering
 
-- Product architecture
-- SaaS development
-- Digital platforms
-- Third-party API integrations
-- Payment infrastructure
-- Subscription and billing workflows
+- Digital product development
+- SaaS architecture
+- Platform engineering
+- Third-party integrations
+- Billing and payment workflows
 - Royalty and payout systems
-- Technical product strategy
+- Data-driven applications
+- Product architecture
+- Technical strategy
+- Digital ecosystems
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 Digital Technology
+### 🌐 Web & Digital Technologies
 
-- Web ecosystems
-- Mobile applications
-- Platform integrations
-- Content distribution systems
-- Automation
-- Data management
-- Cross-platform applications
+- Modern web applications
+- Responsive interfaces
+- Static site generation
+- Frontend build systems
+- Server-rendered architecture
+- API-driven applications
+- Mobile application ecosystems
+- Web performance
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎨 Creative Technology
+### 🧪 Technical Exploration
 
-- Digital music ecosystems
-- Audio production background
-- Creative software
-- Digital media
-- Visual experiences
-- Technology-driven creativity
+- Systems programming
+- Local-first applications
+- Git internals
+- Graph algorithms
+- Cross-platform development
+- Large language models
+- AI-assisted engineering
+- Workflow automation
+- Emerging technologies
 
 </td>
 </tr>
@@ -123,11 +147,11 @@ Outside conventional software development, I also have a creative background in 
 
 ---
 
-# 🛠️ Technology Stack
+# `03` — Technology Stack
 
-Technologies, platforms, tools, and engineering concepts I work with or actively explore.
+The technologies below represent my hands-on development environment, engineering experience, and areas of active exploration.
 
-## Programming Languages & Web Technologies
+## Programming Languages & Web Fundamentals
 
 <p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
@@ -146,34 +170,34 @@ Technologies, platforms, tools, and engineering concepts I work with or actively
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 <img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white"/>
-<img src="https://img.shields.io/badge/Responsive_Design-7952B3?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-## Backend Development & APIs
+## Backend Engineering & API Development
 
 <p>
 <img src="https://img.shields.io/badge/PHP_Backend-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTTP-005C84?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/Webhooks-6C43A5?style=for-the-badge&logo=webhooks&logoColor=white"/>
+</p>
+
+## Authentication, Authorization & Security
+
+<p>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/HS256-424242?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTTPS-2E7D32?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+<img src="https://img.shields.io/badge/API_Security-C62828?style=for-the-badge"/>
 </p>
 
 ## Desktop & Application Development
 
 <p>
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black"/>
-<img src="https://img.shields.io/badge/React_Desktop-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-</p>
-
-## Authentication & Application Security
-
-<p>
-<img src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/API_Security-CC0000?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web_Security-2E7D32?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
 </p>
 
 ## Infrastructure, Hosting & Deployment
@@ -182,11 +206,12 @@ Technologies, platforms, tools, and engineering concepts I work with or actively
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud_Hosting-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/DNS-0050D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SSL%2FTLS-3A873B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deployment-3949AB?style=for-the-badge"/>
 </p>
 
-## Version Control & Development Tools
+## Version Control & Developer Tools
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -196,145 +221,178 @@ Technologies, platforms, tools, and engineering concepts I work with or actively
 <img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=windows-terminal&logoColor=white"/>
 </p>
 
-## Integrations, Payments & Digital Platforms
+## AI, Automation & Emerging Technology
 
 <p>
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
-<img src="https://img.shields.io/badge/Paddle-F5A623?style=for-the-badge&logo=paddle&logoColor=black"/>
-<img src="https://img.shields.io/badge/Payoneer-FF4800?style=for-the-badge&logo=payoneer&logoColor=white"/>
-<img src="https://img.shields.io/badge/Too_Lost-181818?style=for-the-badge&logoColor=white"/>
-</p>
-
-## Creative & Media Tools
-
-<p>
-<img src="https://img.shields.io/badge/FL_Studio-FF9A00?style=for-the-badge&logo=flstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Assisted_Development-171717?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automation-5A4FCF?style=for-the-badge"/>
 </p>
 
 ---
 
-# 🏗️ Engineering Interests
+# `04` — Engineering Domains
 
-Beyond individual technologies, I'm interested in the engineering principles and systems that make modern applications reliable and maintainable.
+Beyond tools and programming languages, I'm interested in the concepts and engineering practices behind complex applications.
 
-| Area | Interests |
+| Domain | Areas of Interest |
 |---|---|
-| Software Architecture | Modular architecture, separation of concerns, maintainability |
-| Backend Engineering | API architecture, service design, data processing |
-| Systems Programming | Rust, memory safety, performance, native applications |
-| Security | Authentication, authorization, application security |
-| Infrastructure | Hosting, DNS, deployment, server management |
-| API Engineering | REST architecture, integrations, token-based authentication |
-| Graph Algorithms | Graph traversal, relationships, visualization |
-| Product Engineering | Product architecture, feature design, user experience |
-| Cross-platform Development | Desktop applications and platform compatibility |
-| Digital Platforms | Music distribution, publishing, billing and payout workflows |
+| Software Architecture | Modular design, separation of concerns, reusable components |
+| API Engineering | REST, authentication, API versioning, integrations |
+| Backend Systems | Business logic, data processing, access control |
+| Application Security | OWASP principles, secure authentication, API protection |
+| Systems Engineering | Linux, resource management, server configuration |
+| Infrastructure | DNS, hosting, deployment, SSL/TLS |
+| Database Engineering | Data modeling, schema migrations, data integrity |
+| Graph Theory | DAGs, traversal, relationships, visualization |
+| Desktop Engineering | Native applications, IPC, cross-platform runtimes |
+| Product Engineering | Architecture, feature design, product lifecycle |
+| Platform Engineering | Integrations, billing, distribution workflows |
+| AI Engineering | LLM architecture, inference, model experimentation |
 
 ---
 
-# 🚀 Projects & Ventures
+# `05` — Projects & Ventures
 
-A selection of projects, products, and technology initiatives I'm involved in.
+I enjoy working on independent software projects and building technology-driven products.
 
-## Independent & Open-Source Development
+## Open Source & Independent Development
 
-### [RepoLens](https://github.com/rootwaiz/RepoLens)
+### 🔭 RepoLens
 
-A cross-platform desktop application focused on Git repository exploration and commit history visualization.
+**[github.com/rootwaiz/RepoLens](https://github.com/rootwaiz/RepoLens)**
 
-**Planned technology:** Rust · Tauri · React · TypeScript
+A cross-platform desktop application designed to explore Git repository history and visualize commit relationships.
 
-**Focus:** Commit graphs, branch relationships, repository analytics, and Git history inspection.
+**Planned technology:**
+Rust · Tauri · React · TypeScript
 
-<sub>Status: Early Development</sub>
+**Focus areas:**
+- Interactive Git commit graphs
+- Branch and merge visualization
+- Repository exploration
+- Commit inspection
+- Contributor analytics
+
+<sub>Current status: Early Development</sub>
 
 ## Technology Ventures
 
-### [Lunovia Group](https://lunovia.com.tr)
+### 🌌 Lunovia Group
 
-A technology-driven venture group focused on developing digital products, software platforms, and technology-led business initiatives.
+**[lunovia.com.tr](https://lunovia.com.tr)**
 
-**Areas:** Software · Technology · Digital Platforms · Product Development
+A technology-driven venture group exploring software, digital products, and technology-led business initiatives.
 
-### [Lunovia Records](https://lunoviarecords.com)
+### 🎵 Lunovia Records
 
-A digital music ecosystem focused on distribution, artist services, music publishing, and royalty-related infrastructure.
+**[lunoviarecords.com](https://lunoviarecords.com)**
 
-**Areas:** Music Distribution · Artist Services · Digital Infrastructure · Publishing
-
-### Lunovia Connect
-
-A platform initiative within the Lunovia ecosystem, focused on digital collaboration and connected services.
+A digital music ecosystem focused on music distribution, artist services, publishing, and digital music infrastructure.
 
 ---
 
-# 🔬 Currently Exploring
+# `06` — Currently Exploring
 
-I'm always interested in expanding my technical knowledge and experimenting with new engineering concepts.
+Technology never stands still, and neither does curiosity.
 
-Some areas I'm particularly interested in:
+Some of the topics I'm currently interested in exploring more deeply:
 
-- Rust and systems programming.
-- Git internals and revision graph algorithms.
-- Native and cross-platform desktop development.
-- Local-first application architecture.
-- Advanced API design and security.
-- Software automation and developer tooling.
-- Infrastructure architecture and deployment.
-- Large language models and AI-assisted engineering.
-- Performance optimization and scalable application design.
+| Topic | Focus |
+|---|---|
+| Rust | Systems programming, ownership, memory safety |
+| Tauri | Cross-platform desktop application development |
+| Git Internals | Commit objects, references, revision traversal |
+| Graph Algorithms | DAGs, graph layouts, node relationships |
+| Application Security | Secure application and API architecture |
+| LLM Engineering | Model architecture, inference, experimentation |
+| Local-first Software | Offline-capable applications and local data |
+| Developer Experience | Productivity tools and software workflows |
 
 ---
 
-# 📈 GitHub Statistics
+# `07` — How I Think About Engineering
+
+### Build to Understand
+
+I prefer learning through implementation, experimentation, and solving real technical problems.
+
+### Architecture Matters
+
+Good software is not only functional. It should also be understandable, maintainable, and designed with its future evolution in mind.
+
+### Security Is Not an Afterthought
+
+Security should be considered from the architectural design stage, not simply added when something goes wrong.
+
+### Independent Thinking
+
+I enjoy questioning conventional approaches, evaluating alternatives, and experimenting with different technical solutions.
+
+### Create Without a Business Case
+
+Not every project needs a monetization strategy. Sometimes the best reason to build something is pure curiosity.
+
+---
+
+# `08` — GitHub Activity
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rootwaiz&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" />
+<a href="https://github.com/rootwaiz">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=rootwaiz&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" />
+</a>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootwaiz&layout=compact&hide_border=true&theme=transparent&langs_count=10" />
+<a href="https://github.com/rootwaiz">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootwaiz&layout=compact&theme=transparent&hide_border=true&langs_count=10" />
+</a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=rootwaiz&theme=transparent&hide_border=true" />
+<a href="https://github.com/rootwaiz">
+<img src="https://streak-stats.demolab.com?user=rootwaiz&theme=transparent&hide_border=true" width="75%" />
+</a>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rootwaiz&theme=github-compact&hide_border=true&area=true" width="100%" />
 
 </div>
 
 ---
 
-# 🌌 Beyond Technology
+# `09` — Beyond the Code
 
-Technology isn't my only interest.
+Technology is a significant part of what I do, but curiosity extends beyond software.
 
-I have a creative background in music, audio production, and digital creativity. This experience has shaped how I approach experimentation, aesthetics, and the relationship between technology and human expression.
+I'm also interested in music, digital creativity, visual experiences, entrepreneurship, and the relationship between technology and creative expression.
 
-I'm also interested in:
+I enjoy exploring ideas across different fields and finding unexpected connections between them.
 
-- Music and digital culture.
-- Product aesthetics and visual design.
-- Creative tools and workflows.
-- Entrepreneurship and independent projects.
-- Learning about different technologies and industries.
-
-I believe technical thinking and creative thinking complement each other.
+I believe technical and creative thinking complement each other.
 
 ---
 
-# 🤝 Let's Connect
+# `10` — Let's Connect
 
-I'm always interested in exchanging ideas, exploring interesting technologies, and connecting with people who enjoy building things.
+I'm always interested in meeting people who enjoy building things, discussing technology, exploring new ideas, and contributing to meaningful projects.
 
-Whether it's software engineering, open-source development, technology, or creative experimentation — meaningful conversations and collaborations are always welcome.
+Whether it's software engineering, open source, infrastructure, security, or creative technology, I'm always open to interesting conversations.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-@rootwaiz-181717?style=for-the-badge&logo=github)](https://github.com/rootwaiz)
-[![Website](https://img.shields.io/badge/Website-Lunovia-7050C8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lunovia.com.tr)
+<a href="https://github.com/rootwaiz">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
 
-<br/>
+<a href="https://lunovia.com.tr">
+<img src="https://img.shields.io/badge/Website-Explore-7654D6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-**Build with curiosity. Engineer with purpose. Create without limits.**
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8057D5,50:31215E,100:100D1C&height=130&section=footer" width="100%" />
+### Build with curiosity. Engineer with purpose. Create without limits.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8962DB,40:50318B,100:100D1C&height=140&section=footer" width="100%" />
 
 </div>
